@@ -1,0 +1,608 @@
+{
+  "siteLogoUrl": "",
+  "siteLogoHeight": 120,
+  "siteName": "WS",
+  "siteSubtitle": "M&A CONSULTANT",
+  "heroBadge": "EXCLUSIVIDADE NO MIDDLE MARKET • SIGILO ABSOLUTO",
+  "heroTitle": "Venda ou Compre Sua Empresa, Fábrica ou Ativo com quem Entende de Valor",
+  "heroSubtitle": "Conectamos fundadores, acionistas e industriais diretamente a mais de 350 fundos de Private Equity, Family Offices e grandes conglomerados compradores com sigilo bancário.",
+  "heroCtaPrimary": "Avaliar Minha Empresa (Valuation)",
+  "heroCtaSecondary": "Ver Oportunidades Sigilosas",
+  "whatsappNumber": "5538998807000",
+  "contactEmail": "vendaseuativo@gmail.com",
+  "heroStats": [
+    {
+      "label": "Volume em Operações M&A",
+      "value": "R$ 1,8 Bi+"
+    },
+    {
+      "label": "Fundos & Compradores Ativos",
+      "value": "350+"
+    },
+    {
+      "label": "Sigilo & Blindagem em Contrato",
+      "value": "100%"
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "ws-founder",
+      "name": "Leonardo Oliveira",
+      "role": "Managing Partner & Founder (Sócio Fundador)",
+      "area": "M&A Estratégico & valuation",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "shortBio": "Especialista em negociação e alienação de ativos empresariais complexos, com mais de 18 anos atuando em fusões e reestruturação societária.",
+      "fullBio": [
+        "Liderou mais de R$ 1,8 Bilhão em transações societárias no Middle Market brasileiro ao longo de sua trajetória executiva.",
+        "Atuou como conselheiro e negociador estratégico em operações envolvendo fundos de Private Equity europeus, norte-americanos e Faria Lima.",
+        "Sólida expertise em avaliação econômico-financeira (Valuation FDC/Múltiplos), auditoria preventiva e maximização de valor na saída de fundadores."
+      ],
+      "credentials": [
+        "MBA em Finanças Corporativas (FGV)",
+        "Certificação CGA/CFA Nível II",
+        "Membro IBGC"
+      ],
+      "experienceYears": "+18 Anos",
+      "linkedin": "https://linkedin.com",
+      "email": "leonardo@vendaseuativo.com"
+    },
+    {
+      "id": "ws-head-ib",
+      "name": "Carlos Eduardo Mendes",
+      "role": "Head de Corporate Finance & Capital Markets",
+      "area": "Estruturação de Dívida & Crédito",
+      "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80",
+      "shortBio": "Ex-diretor de Investment Banking com histórico de liderança em captação de recursos, emissão de debêntures e operações estruturadas.",
+      "fullBio": [
+        "Construiu carreira executiva de 15 anos em instituições bancárias de primeira linha em São Paulo e Nova York.",
+        "Especializado na modelagem de alavancagem financeira, estruturação de CRI/CRA e conexão com Family Offices institucionais.",
+        "Responsável por conduzir auditorias financeiras (Due Diligence) de alta precisão em negociações industriais tier 1."
+      ],
+      "credentials": [
+        "Mestrado em Economia (INSPER)",
+        "Ex-Big 4 Transaction Services"
+      ],
+      "experienceYears": "+15 Anos",
+      "linkedin": "https://linkedin.com",
+      "email": "carlos.mendes@vendaseuativo.com"
+    },
+    {
+      "id": "ws-head-legal",
+      "name": "Dra. Beatriz Alcantara",
+      "role": "Diretora Jurídica & Governança Societária",
+      "area": "Direito Societário & Tributário",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
+      "shortBio": "Advogada especialista em fusões, cisões, contratos de SPA (Stock Purchase Agreement) e blindagem tributária de patrimônio empresarial.",
+      "fullBio": [
+        "Coordena a estruturação legal e sigilosa de todas as operações da WS M&A Consultant, garantindo risco zero para vendedores e compradores.",
+        "Profunda vivência na elaboração de Acordos de Confidencialidade (NDA), pactos de sócios e resolução de litígios societários em empresas familiares.",
+        "Pós-graduada em Direito Tributário Internacional com foco em eficiência fiscal no fechamento de transações."
+      ],
+      "credentials": [
+        "LL.M em Direito Societário (USP)",
+        "Especialista em Planejamento Patrimonial"
+      ],
+      "experienceYears": "+14 Anos",
+      "linkedin": "https://linkedin.com",
+      "email": "beatriz.alcantara@vendaseuativo.com"
+    },
+    {
+      "id": "ws-head-pe",
+      "name": "Rodrigo Vasconcelos",
+      "role": "Head de Investor Relations & Private Equity",
+      "area": "Conexão com Fundos & Compradores",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80",
+      "shortBio": "Responsável pela originação e relacionamento contínuo com mais de 350 fundos de investimento institucionais e grupos industriais compradores.",
+      "fullBio": [
+        "Gerencia o deal flow confidencial e o matching de oportunidades de venda de ativos com a tese exata de cada comprador homologado.",
+        "Vasta rede de contatos com decisores de M&A em multinacionais e holdings nacionais em busca de consolidação inorgânica.",
+        "Experiência em roadshows de captação e precificação competitiva de ativos no setor agro e varejo."
+      ],
+      "credentials": [
+        "B.S. Engenharia de Produção (Poli-USP)",
+        "Especialista em Negociação Estratégica"
+      ],
+      "experienceYears": "+12 Anos",
+      "linkedin": "https://linkedin.com",
+      "email": "rodrigo.vasconcelos@vendaseuativo.com"
+    }
+  ],
+  "newsItems": [
+    {
+      "id": "news-hering",
+      "title": "Grupo Soma adquire a Hering por R$ 5,1 Bilhões",
+      "subtitle": "Consolidação histórica no varejo de moda brasileiro une duas potências do vestuário nacional.",
+      "sector": "Varejo & Moda",
+      "value": "R$ 5,1 BI",
+      "date": "Transação Concluída",
+      "summary": "A aquisição em dinheiro e ações representou um prêmio expressivo sobre o valor de mercado, demonstrando como marcas consolidadas com rede de distribuição robusta e fluxo de caixa previsível atraem avaliações premium.",
+      "insight": "Insight WS M&A: Empresas tradicionais que passam por digitalização de canais ganham multiplicadores de Valuation até 40% superiores em negociações estratégicas.",
+      "source": "Valor Econômico / Exame",
+      "featured": true
+    },
+    {
+      "id": "news-arezzo-soma",
+      "title": "Fusão Arezzo&Co e Grupo Soma cria gigante de R$ 12 Bilhões",
+      "subtitle": "Nascimento da AZZAS 2154, o maior conglomerado de marcas de moda da América Latina com 34 grifes.",
+      "sector": "Varejo & Moda",
+      "value": "R$ 12 BI",
+      "date": "Mega Fusão",
+      "summary": "A união de sinergias operacionais, logísticas e canais digitais das duas companhias criou uma gigante do varejo capaz de competir diretamente com players internacionais.",
+      "insight": "Insight WS M&A: Operações de fusão (Merger) entre concorrentes complementares geram ganhos expressivos de escala e redução drástica no custo de aquisição de clientes (CAC).",
+      "source": "InfoMoney / Bloomberg",
+      "featured": true
+    },
+    {
+      "id": "news-cacau-show",
+      "title": "Cacau Show adquire fábrica e ativos industriais da Chocolates Pan",
+      "subtitle": "Expansão de capacidade produtiva via arrematação estratégica de parque fabril em São Paulo.",
+      "sector": "Alimentos & Indústria",
+      "value": "R$ 71 Milhões",
+      "date": "Aquisição de Ativos",
+      "summary": "A compra do complexo industrial em leilão permitiu à Cacau Show incorporar maquinário especializado, galpões logísticos e marca tradicional do mercado paulista com agilidade e excelente relação custo-benefício.",
+      "insight": "Insight WS M&A: A compra e venda de ativos imobiliários industriais (Distressed ou em reestruturação) oferece liquidez imediata aos vendedores e expansão rápida sem tempo de construção.",
+      "source": "Estadão / Exame"
+    },
+    {
+      "id": "news-totvs-rd",
+      "title": "TOTVS compra RD Station por R$ 1,86 Bilhão",
+      "subtitle": "Maior transação de SaaS B2B do Brasil fortalece ecossistema de marketing digital e automação.",
+      "sector": "Tecnologia & SaaS",
+      "value": "R$ 1,86 BI",
+      "date": "Aquisição Tech",
+      "summary": "A líder brasileira de ERP adquiriu 92% da RD Station pagando múltiplos elevados sobre receita recorrente (ARR), consolidando o mercado de software para PMEs.",
+      "insight": "Insight WS M&A: Negócios com receita recorrente contínua, baixo churn e alta retenção de clientes comandam os maiores múltiplos de Valuation do mercado.",
+      "source": "Neofeed / Exame"
+    },
+    {
+      "id": "news-rede-dor",
+      "title": "Rede D’Or compra SulAmérica em transação de R$ 13 Bilhões",
+      "subtitle": "União da maior rede de hospitais privados do país com uma das maiores seguradoras independentes.",
+      "sector": "Saúde & Seguros",
+      "value": "R$ 13 BI",
+      "date": "M&A Estratégico",
+      "summary": "A transação verticalizou o setor de saúde suplementar no Brasil, integrando a cadeia de prestação de serviços hospitalares ao financiamento e gestão de planos de saúde.",
+      "insight": "Insight WS M&A: A verticalização de ecossistemas blindar margens e garante fluxo constante de demanda, sendo um dos maiores motivadores de aquisições corporativas.",
+      "source": "Exame / Valor Econômico"
+    },
+    {
+      "id": "news-middle-market",
+      "title": "Middle Market lidera 78% das Fusões e Aquisições no Brasil",
+      "subtitle": "Empresas com faturamento entre R$ 10 mi e R$ 300 mi são o principal foco de fundos e investidores.",
+      "sector": "Tendência M&A",
+      "value": "Alta Demanda",
+      "date": "Radar de Mercado",
+      "summary": "Relatórios recentes da KPMG e PwC mostram que as transações de médio porte no Brasil continuam aquecidas, impulsionadas pela busca de consolidação regional por parte de fundos de Private Equity e sucessão familiar.",
+      "insight": "Insight WS M&A: É o momento ideal para empresas familiares e fundadores estruturarem a governança e buscarem liquidez com investidores qualificados.",
+      "source": "Relatório KPMG M&A no Brasil"
+    }
+  ],
+  "customAssets": [
+    {
+      "id": "ma-mineracao-to",
+      "code": "COD-TO-5501",
+      "title": "Mineração de Ouro Aluvionar e Filão (Portaria de Lavra PLG Ativa)",
+      "category": "empresas-venda",
+      "categoryLabel": "Empresas à Venda",
+      "sector": "Mineração e Recursos Naturais",
+      "state": "Tocantins",
+      "stateCode": "TO",
+      "revenue": "R$ 68,0 MM/ano",
+      "ebitda": "R$ 28,5 MM/ano",
+      "price": "R$ 85,0 MM",
+      "priceNumeric": 85000000,
+      "summary": "Jazida aurífera em operação no estado do Tocantins (TO), com direitos minerais e portaria de lavra 100% regularizados na ANM (Agência Nacional de Mineração) e licenças ambientais vigentes.",
+      "fullDescription": "Ativo de mineração em plena operação na região do Tocantins. Área com mais de 3.200 hectares com pesquisa geológica certificada (padrão NI 43-101 / JORC), teor médio de 2,8g a 4,5g por tonelada de minério. Planta de beneficiamento gravimétrico e lixiviação instalada e operando com capacidade de processamento de 1.200 toneladas/dia. Acesso facilitado por rodovias pavimentadas, subestação de energia própria ligada ao grid nacional e captação de água outorgada. Baixo custo operacional (AISC) e alto potencial de expansão das reservas cubadas por prospecção profunda.",
+      "highlights": [
+        "Direitos minerais e Portaria de Lavra definitivos e 100% regularizados junto à ANM",
+        "Planta de beneficiamento gravimétrico e lixiviação com capacidade de 1.200 t/dia em operação",
+        "Pesquisa geológica certificada com teor médio de 2,8g a 4,5g/t e reservas cubadas de alta longevidade",
+        "Margem EBITDA operacional superior a 41% com baixo custo de extração (AISC otimizado)"
+      ],
+      "status": "Disponível",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&q=80",
+        "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-heavy-machinery-excavating-41712-large.mp4",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2026-07-01",
+      "multiple": "3.0x EBITDA"
+    },
+    {
+      "id": "ma-metal-01",
+      "code": "COD-SP-9402",
+      "title": "Indústria Metalúrgica de Autopeças Tier 1",
+      "category": "empresas-venda",
+      "categoryLabel": "Empresas à Venda",
+      "sector": "Metalurgia / Automotivo",
+      "state": "São Paulo",
+      "stateCode": "SP",
+      "revenue": "R$ 48,5 MM/ano",
+      "ebitda": "R$ 8,2 MM/ano",
+      "price": "R$ 45,0 MM",
+      "priceNumeric": 45000000,
+      "summary": "Empresa consolidada com 25 anos de mercado, fornecedora homologada de grandes montadoras automotivas e agrícolas com contratos de longo prazo.",
+      "fullDescription": "Ativo industrial de alta tecnologia localizado no interior de São Paulo em parque próprio de 14.000m². Parque de maquinário automatizado com células robotizadas de solda e estampagem pesada. Certificações ISO 9001 e IATF 16949 ativas. Baixo endividamento bancário e gestão executiva de mercado pronta para transição.",
+      "highlights": [
+        "Contratos de fornecimento plurianuais com montadoras Tier 1",
+        "Parque fabril de 14.000m² avaliado em R$ 15 MM incluso na transação",
+        "Margem EBITDA sólida e recorrente de ~17%",
+        "Equipe técnica e diretoria operacional que permanece na transação"
+      ],
+      "status": "Disponível",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+        "https://assets.mixkit.co/videos/preview/mixkit-business-people-walking-in-a-corporate-building-42646-large.mp4",
+        "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-15",
+      "multiple": "5.4x EBITDA"
+    },
+    {
+      "id": "ma-saas-02",
+      "code": "COD-PR-8104",
+      "title": "SaaS B2B de Gestão Logística e Roteirização IA",
+      "category": "empresas-venda",
+      "categoryLabel": "Empresas à Venda",
+      "sector": "Tecnologia / Software",
+      "state": "Paraná",
+      "stateCode": "PR",
+      "revenue": "R$ 14,2 MM/ano (ARR)",
+      "ebitda": "R$ 4,8 MM/ano",
+      "price": "R$ 38,0 MM",
+      "priceNumeric": 38000000,
+      "summary": "Software SaaS proprietário com receita 100% recorrente, atendendo mais de 450 transportadoras e grandes operadores logísticos em todo o Sul/Sudeste.",
+      "fullDescription": "Plataforma em nuvem com algoritmos proprietários de otimização de frota e rastreamento IoT. Churn anual inferior a 3.5% e Net Revenue Retention (NRR) de 118%. Crescimento orgânico consistente superior a 35% ao ano nos últimos 3 anos.",
+      "highlights": [
+        "Receita Anual Recorrente (ARR) de R$ 14.2 milhões com 34% de margem EBITDA",
+        "Mais de 450 clientes ativos corporativos de médio e grande porte",
+        "Propriedade intelectual de algoritmos de roteirização com inteligência artificial",
+        "Possibilidade de aquisição de 100% ou controle (80%)"
+      ],
+      "status": "Exclusividade",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "https://assets.mixkit.co/videos/preview/mixkit-modern-office-with-glass-walls-41484-large.mp4",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-20",
+      "multiple": "7.9x EBITDA"
+    },
+    {
+      "id": "ma-agro-03",
+      "code": "COD-MT-7210",
+      "title": "Grupo Agroindustrial de Armazenagem e Grãos",
+      "category": "investimento",
+      "categoryLabel": "Empresas para Investimento",
+      "sector": "Agronegócio / Logística",
+      "state": "Mato Grosso",
+      "stateCode": "MT",
+      "revenue": "R$ 180,0 MM/ano",
+      "ebitda": "R$ 22,5 MM/ano",
+      "price": "R$ 40,0 MM (Aporte de Mezanino)",
+      "priceNumeric": 40000000,
+      "summary": "Busca investidor financeiro ou fundo para expansão da capacidade estática de silos em eixo rodoviário estratégico de escoamento agrícola.",
+      "fullDescription": "Grupo com 4 unidades de recebimento e beneficiamento de soja e milho estrategicamente localizados ao longo da BR-163. Operação busca aporte primário para dobrar capacidade de armazenagem e expansão de financiamento de insumos (barter).",
+      "highlights": [
+        "Localização geográfica imbatível no coração da produção de grãos de MT",
+        "Carteira de produtores fidelizada com mais de 30.000 hectares contratados",
+        "Garantias reais robustas (imóveis industriais e recebíveis agrícolas)",
+        "Governança estruturada auditada por Big Four"
+      ],
+      "status": "Disponível",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-18"
+    },
+    {
+      "id": "ma-saude-04",
+      "code": "COD-RJ-5501",
+      "title": "Rede de Clínicas de Diagnóstico por Imagem e Laboratório",
+      "category": "empresas-venda",
+      "categoryLabel": "Empresas à Venda",
+      "sector": "Saúde / Medicina",
+      "state": "Rio de Janeiro",
+      "stateCode": "RJ",
+      "revenue": "R$ 28,0 MM/ano",
+      "ebitda": "R$ 6,1 MM/ano",
+      "price": "R$ 32,0 MM",
+      "priceNumeric": 32000000,
+      "summary": "Rede de 5 unidades premium na capital fluminense, com equipamentos de ressonância magnética e tomografia de última geração quitados.",
+      "fullDescription": "Atendimento credenciado com todos os principais convênios médicos do país e forte fluxo particular. Parque tecnológico modernizado com inteligência artificial para laudos rápidos. Operação sem contingências jurídicas relevantes.",
+      "highlights": [
+        "5 unidades estrategicamente situadas em pontos nobres do Rio de Janeiro",
+        "Mais de 180.000 exames realizados anualmente",
+        "Equipamentos de ressonância de alto campo 100% quitados e em garantia",
+        "Sinergia imediata para grandes redes hospitalares ou fundos de Private Equity"
+      ],
+      "status": "Disponível",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-25",
+      "multiple": "5.2x EBITDA"
+    },
+    {
+      "id": "ma-precatorio-05",
+      "code": "COD-DF-1092",
+      "title": "Precatório Federal Natureza Alimentar - TRF1",
+      "category": "precatorios",
+      "categoryLabel": "Precatórios",
+      "sector": "Ativos Judiciais",
+      "state": "Distrito Federal",
+      "stateCode": "DF",
+      "price": "R$ 14,5 MM (Face Value: R$ 21,8 MM)",
+      "priceNumeric": 14500000,
+      "summary": "Precatório federal alimentar incontroverso inscrito no orçamento de 2026, com deságio atrativo para compensação tributária ou rentabilidade.",
+      "fullDescription": "Ativo judicial federal sem discussão de mérito ou pendência recursal, titularidade única de servidor público federal aposentado. Certidão de regularidade fiscal emitida, excelente para fundos FIDC ou empresas com grande exposição a impostos federais.",
+      "highlights": [
+        "Deságio negociável na faixa de 33% sobre o valor de face atualizado",
+        "Natureza Alimentar Federal (prioridade na fila de pagamentos)",
+        "Auditoria jurídica completa com Due Diligence pré-aprovada por escritório parceiro",
+        "Transação rápida com cessão de crédito em cartório por escritura pública"
+      ],
+      "status": "Disponível",
+      "confidential": false,
+      "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-28"
+    },
+    {
+      "id": "ma-cred-06",
+      "code": "COD-SC-3341",
+      "title": "Operação de Crédito Estruturado CRA / Debêntures (Indústria Têxtil)",
+      "category": "credito",
+      "categoryLabel": "Crédito Empresarial",
+      "sector": "Têxtil / Exportação",
+      "state": "Santa Catarina",
+      "stateCode": "SC",
+      "revenue": "R$ 110,0 MM/ano",
+      "ebitda": "R$ 18,0 MM/ano",
+      "price": "Captação: R$ 25,0 MM",
+      "priceNumeric": 25000000,
+      "minFunding": "R$ 15,0 MM",
+      "maxFunding": "R$ 30,0 MM",
+      "term": "60 meses",
+      "rate": "CDI + 4,2% a.a.",
+      "summary": "Indústria exportadora catarinense busca emissão de debêntures com garantia imobiliária (alienação fiduciária de planta fabril avaliada em R$ 45 MM).",
+      "fullDescription": "Empresa líder na fabricação de tecidos técnicos com forte exportação para EUA e Europa (receita dolarizada de 40%). Operação visa alongamento de perfil de dívida e aquisição de teares alemães de alta produtividade. Remuneração sugerida: CDI + 4,2% a.a.",
+      "highlights": [
+        "Garantia real imobiliária com índice de cobertura LTV de 180%",
+        "Receita em dólar provê proteção natural contra oscilações cambiais",
+        "Rating de crédito interno BBB+ com histórico de inadimplência zero",
+        "Prazo proposto de 60 meses com carência de 12 meses para principal"
+      ],
+      "status": "Disponível",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-22"
+    },
+    {
+      "id": "ma-ind-07",
+      "code": "COD-MG-4412",
+      "title": "Planta Industrial Metalmecânica Desativada + Terreno 50.000m²",
+      "category": "industriais",
+      "categoryLabel": "Ativos Industriais",
+      "sector": "Infraestrutura / Industrial",
+      "state": "Minas Gerais",
+      "stateCode": "MG",
+      "price": "R$ 22,0 MM",
+      "priceNumeric": 22000000,
+      "summary": "Complexo industrial moderno em Betim/MG próximo a rodovias federais, galpão de 12.000m² com pontes rolantes de até 30 toneladas.",
+      "fullDescription": "Ativo ideal para instalação imediata de indústrias pesadas, centros de distribuição ou siderurgia. Subestação elétrica própria de 5 MVA instalada, piso de alta capacidade de carga (8 ton/m²) e poço artesiano outorgado com vazão de 40.000 litros/hora.",
+      "highlights": [
+        "Terreno plano de 50.000m² com 12.000m² de área construída em pré-moldado",
+        "Equiado com 4 pontes rolantes em perfeito estado operacional",
+        "Subestação de energia própria de 5 MVA e poço artesiano homologado",
+        "Pronto para ocupação imediata sem débitos fiscais ou trabalhistas vinculados"
+      ],
+      "status": "Disponível",
+      "confidential": false,
+      "image": "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-19"
+    },
+    {
+      "id": "ma-varejo-08",
+      "code": "COD-SP-6019",
+      "title": "Rede de Supermercados Gourmet de Bairro (8 Lojas)",
+      "category": "empresas-venda",
+      "categoryLabel": "Empresas à Venda",
+      "sector": "Varejo Alimentício",
+      "state": "São Paulo",
+      "stateCode": "SP",
+      "revenue": "R$ 135,0 MM/ano",
+      "ebitda": "R$ 11,5 MM/ano",
+      "price": "R$ 52,0 MM",
+      "priceNumeric": 52000000,
+      "summary": "Rede supermercadista de alto padrão localizada em bairros nobres da Grande São Paulo com excelente ticket médio e adega especializada.",
+      "fullDescription": "Marca fortíssima junto ao público AB, com padaria artesanal e rotisseria própria de alta margem. Centro de distribuição próprio alugado estrategicamente no Rodoanel. Venda por motivos de sucessão familiar.",
+      "highlights": [
+        "8 lojas físicas reformadas nos últimos 2 anos com equipamentos de refrigeração eficientes",
+        "Forte operação de e-commerce e delivery próprio representando 18% das vendas",
+        "Margem bruta acima da média do setor (31%) devido aos produtos importados e perecíveis premium",
+        "Nenhum passivo bancário de curto prazo relevante"
+      ],
+      "status": "Em Negociação Privada",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-10",
+      "multiple": "4.5x EBITDA"
+    },
+    {
+      "id": "ma-imovel-09",
+      "code": "COD-PR-9011",
+      "title": "Edifício Corporativo AAA Triplo em Curitiba (Renda de 9,8% a.a.)",
+      "category": "imoveis",
+      "categoryLabel": "Imóveis Corporativos",
+      "sector": "Real Estate / Corporativo",
+      "state": "Paraná",
+      "stateCode": "PR",
+      "price": "R$ 68,0 MM",
+      "priceNumeric": 68000000,
+      "summary": "Prédio comercial monousuário locado para multinacional de tecnologia em contrato atípico de 10 anos (Built to Suit residual).",
+      "fullDescription": "Edifício com certificação LEED Gold no Batel, 6.400m² de ABL, estacionamento para 180 veículos e geradores para 100% da carga. Fluxo de caixa limpo e garantido por fiança bancária de banco de primeira linha.",
+      "highlights": [
+        "Cap Rate contratado de aproximadamente 9,8% ao ano corrigido pelo IPCA",
+        "Inquilino multinacional com faturamento global na casa de bilhões de dólares",
+        "Sem vacância ou custos de manutenção estrutural a cargo do locador",
+        "Oportunidade ideal para Fundos Imobiliários (FIIs) ou Family Offices"
+      ],
+      "status": "Disponível",
+      "confidential": false,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2025-06-14"
+    },
+    {
+      "id": "ma-part-10",
+      "code": "COD-RS-2201",
+      "title": "Venda de Participação Minoritária (30%) em Operadora de Telecom ISP",
+      "category": "participacoes",
+      "categoryLabel": "Participações Societárias",
+      "sector": "Telecomunicações / Fibra Óptica",
+      "state": "Rio Grande do Sul",
+      "stateCode": "RS",
+      "revenue": "R$ 62,0 MM/ano",
+      "ebitda": "R$ 24,0 MM/ano",
+      "price": "R$ 28,0 MM (30% das cotas)",
+      "priceNumeric": 28000000,
+      "summary": "Provedor de internet fibra óptica FTTH líder em 14 municípios gaúchos, com mais de 75.000 assinantes residenciais e corporativos ativos.",
+      "fullDescription": "Rede 100% fibra própria com mais de 3.200 km de backbone e redes de acesso. ARPU estável de R$ 98,00 e infraestrutura redundante. Aporte visa consolidação inorgânica (aquisição de 3 ISPs vizinhos menores).",
+      "highlights": [
+        "Mais de 75.000 clientes ativos com baixíssimo índice de cancelamento",
+        "Margem EBITDA excepcional de 38,7%",
+        "Acionistas majoritários experientes com histórico comprovado de crescimento",
+        "Assento no Conselho de Administração e pacto de acionistas de proteção"
+      ],
+      "status": "Disponível",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-27",
+      "multiple": "3.8x EBITDA"
+    },
+    {
+      "id": "ma-edu-11",
+      "code": "COD-SP-1144",
+      "title": "Faculdade Particular de Medicina e Cursos da Saúde",
+      "category": "empresas-venda",
+      "categoryLabel": "Empresas à Venda",
+      "sector": "Educação Superior",
+      "state": "São Paulo",
+      "stateCode": "SP",
+      "revenue": "R$ 72,0 MM/ano",
+      "ebitda": "R$ 21,5 MM/ano",
+      "price": "R$ 130,0 MM",
+      "priceNumeric": 130000000,
+      "summary": "Instituição de ensino superior credenciada com nota máxima no MEC (CC 5), com 120 vagas anuais autorizadas para Medicina e cursos da saúde.",
+      "fullDescription": "Campus próprio moderno com laboratórios de anatomia e simulação realística de nível internacional. Parceria de internato firmada com 4 hospitais regionais de grande porte. Inadimplência inferior a 2%.",
+      "highlights": [
+        "120 vagas de Medicina autorizadas com processo seletivo concorrido (15 candidatos/vaga)",
+        "Margem operacional líquida e previsibilidade de receita em contratos de 6 anos",
+        "Sem passivo fiscal ou tributário pendente",
+        "Ativo cobiçado por grandes grupos educacionais de capital aberto"
+      ],
+      "status": "Exclusividade",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-08",
+      "multiple": "6.0x EBITDA"
+    },
+    {
+      "id": "ma-outros-12",
+      "code": "COD-BA-7731",
+      "title": "Concessão PCH (Pequena Central Hidrelétrica) em Operação 12 MW",
+      "category": "outros",
+      "categoryLabel": "Outros Ativos",
+      "sector": "Energia Renovável",
+      "state": "Bahia",
+      "stateCode": "BA",
+      "revenue": "R$ 21,0 MM/ano",
+      "ebitda": "R$ 16,5 MM/ano",
+      "price": "R$ 95,0 MM",
+      "priceNumeric": 95000000,
+      "summary": "Usina hidrelétrica em operação com PPA (Contrato de Compra e Venda de Energia) assinado no mercado livre por mais 14 anos com indexação ao IGPM.",
+      "fullDescription": "Ativo gerador de energia limpa com turbinas Kaplan em excelente estado de conservação, outorga da ANEEL válida até 2048. Custos de O&M (operação e manutenção) extremamente otimizados, gerando caixa livre robusto mensalmente.",
+      "highlights": [
+        "Geração média de 7,8 MW médios garantidos por histórico hidrológico de 10 anos",
+        "EBITDA margem na casa de 78% (característico de ativos hidrelétricos consolidados)",
+        "Contrato de longo prazo com consumidor eletrointensivo com rating AA",
+        "Estruturada em SPE (Sociedade de Propósito Específico) limpa"
+      ],
+      "status": "Disponível",
+      "confidential": true,
+      "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80"
+      ],
+      "createdAt": "2025-06-26"
+    }
+  ],
+  "videoPitches": [
+    {
+      "id": "video-cidade",
+      "title": "Apresentação da Cidade / Oportunidades M&A",
+      "category": "Desenvolvimento & Oportunidade Regional",
+      "duration": "04:15",
+      "description": "Apresentação institucional pública sobre infraestrutura, potencial econômico e destaques de negócios na nossa região.",
+      "mp4Url": "https://www.youtube.com/watch?v=mmLEKg_0Pv0",
+      "posterImage": "https://img.youtube.com/vi/mmLEKg_0Pv0/hqdefault.jpg"
+    },
+    {
+      "id": "video-inst",
+      "title": "Apresentação Institucional WS M&A Consultant",
+      "category": "Institucional",
+      "duration": "02:15",
+      "description": "Conheça nossa governança executiva, metodologia de Valuation e como estruturamos negociações sigilosas de fusões e aquisições.",
+      "mp4Url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "posterImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "video-teaser",
+      "title": "Teaser Confidencial: Indústria Metalúrgica Tier 1 (SP)",
+      "category": "Teaser de Ativo",
+      "duration": "01:40",
+      "description": "Tour virtual aéreo e destaques do parque fabril automatizado de 14.000m² disponível para alienação em São Paulo.",
+      "mp4Url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "posterImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
+    }
+  ]
+}

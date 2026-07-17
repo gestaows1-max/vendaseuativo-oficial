@@ -1,0 +1,6 @@
+{
+  "name": "Venda Seu Ativo | WS M&A Consultant",
+  "description": "Plataforma executiva de M&A, venda de empresas, captação de recursos, precatórios e conexão com investidores qualificados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
